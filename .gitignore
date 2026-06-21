@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+database/app.db
+
+logs/*.log
+
+.pytest_cache/
+.coverage
+htmlcov/

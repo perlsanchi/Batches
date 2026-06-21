@@ -1,0 +1,4 @@
+database:
+  path: C:\Users\Natasha\Desktop\bat_cust_com\batch.db
+input:
+  csv_path: input/customers.csv

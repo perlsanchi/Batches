@@ -1,0 +1,7 @@
+pandas
+PyYAML
+PyJWT
+python-dotenv
+requests
+pytest
+pytest-cov

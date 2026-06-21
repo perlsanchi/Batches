@@ -1,0 +1,31 @@
+File - 
+created a batch process which fetches a csv file and then preprocesses it and then dumps it in a table and then from there user id, it fetches the name, email of the customer and then update that dumped table with the email against it and mark it as processed P, now after updating all the customers as P inside while loop.. it will then mark it as N means notification delivery stage.. here it will insert record in NSM table and then will call email code internally which requires JWT authentication of the user uploadig the csv file. after that mails will be sent to the customers.
+
+for this 
+
+notification_batch/
+│
+├── main.py
+├── requirements.txt
+├── .env
+│
+├── config/
+│   ├── config.yaml
+│   └── config_loader.py
+│
+├── database/
+│   ├── app.db
+│   ├── schema.sql
+│   └── db.py
+│
+├── input/
+│   └── customers.csv
+│
+├── services/
+│   ├── csv_service.py
+│   ├── jwt_service.py
+│   ├── email_service.py
+│   └── batch_service.py
+│
+└── logs/
+    └── batch.log
